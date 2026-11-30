@@ -6,8 +6,8 @@ Welcome to my programming practice repository!
 ## Student Information
 
 - **Name:**
-- **Student ID:**
-- **Section:**
+- **Student ID: 0112620246**
+- **Section:** 
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
 - **Trimester:**
