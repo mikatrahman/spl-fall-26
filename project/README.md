@@ -12,8 +12,8 @@ The purpose of this project is to apply the C programming concepts learned throu
 
 | Information | Details |
 |---|---|
-| Student Name | |
-| Student ID | |
+| Student Name | Md Mikatur Rahman |
+| Student ID | 0112620246 |
 | Section | |
 | GitHub Username | |
 | Project Title | |
