@@ -22,16 +22,16 @@ The purpose of this project is to apply the C programming concepts learned throu
 
 ## 2. Project Overview
 
-**Project Title:**
+**Project Title: Coaching Centre Fee Manager**
 
-**Problem Statement:**
+**Problem Statement: Small coaching centres often track student fees and dues manually on paper. This makes it difficult and time-consuming to verify who has paid, track payment dates, and calculate total outstanding dues accurately.**
 
 Describe the problem your project aims to solve.
 
 **Project Objectives:**
-1.
-2.
-3.
+1. Digitize student registration and monthly fee records using structured C programming.
+2. Enable fast searching, sorting, updating, and accurate calculation of monthly dues and defaulters.
+3. Ensure permanent data storage using text files so records persist across program sessions.
 
 **Proposed Solution:**
 
