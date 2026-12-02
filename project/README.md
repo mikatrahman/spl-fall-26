@@ -14,9 +14,9 @@ The purpose of this project is to apply the C programming concepts learned throu
 |---|---|
 | Student Name | Md Mikatur Rahman |
 | Student ID | 0112620246 |
-| Section | |
-| GitHub Username | |
-| Project Title | |
+| Section | F |
+| GitHub Username | mikatrahman |
+| Project Title | Coaching Centre Fee Manager |
 
 ---
 
