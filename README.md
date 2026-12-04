@@ -7,7 +7,7 @@ Welcome to my programming practice repository!
 
 - **Name:Md. Mikatur Rahman**
 - **Student ID: 0112620246**
-- **Section:F** 
+- **Section: F** 
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
 - **2nd Trimester**
